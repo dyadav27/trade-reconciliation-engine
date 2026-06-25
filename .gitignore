@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated Data & Logs
+*.csv
+*.json
+*.log
+
+# Generated Reports & Dashboards
+*.xlsx
+*.png
+
+# Streamlit/FastAPI
+.streamlit/
+.pytest_cache/
